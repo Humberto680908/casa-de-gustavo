@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #EFEDE4; }
+img { display: block; }
+::selection { background: #C8924A; color: #F4F2EA; }
+
+@keyframes ripple {
+  0%   { box-shadow: 0 0 0 0 rgba(200,146,74,.4); }
+  100% { box-shadow: 0 0 0 20px rgba(200,146,74,0); }
+}
+@keyframes blink {
+  0%, 100% { opacity: .25; }
+  50%      { opacity: 1; }
+}
+
+#app-body { font-family: 'Hanken Grotesk', sans-serif; }
+
+@media (max-width: 880px) {
+  #topnav-links { display: none !important; }
+  #nav-cta { display: none !important; }
+  #bottom-tabs { display: flex !important; }
+  #app-body { padding-bottom: 80px !important; }
+}
